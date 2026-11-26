@@ -78,10 +78,27 @@
     "fr": "Venus de planètes lointaines et de vieux contes.",
     "en": "From distant planets and old fairy tales."
    }
+  },
+  {
+   "key": "geloof",
+   "name": {
+    "nl": "Geloof & traditie",
+    "fr": "Foi & tradition",
+    "en": "Faith & tradition"
+   },
+   "tagline": {
+    "nl": "Een klein, warm gebaar voor thuis of als cadeau.",
+    "fr": "Un petit geste chaleureux, pour la maison ou à offrir.",
+    "en": "A small, warm touch for home or as a gift."
+   }
   }
  ],
  "featured": {
-  "hero": {"halloween": "pumpkin-killer", "kerst": "cute-husky", "none": "alien-baby"},
+  "hero": {
+   "halloween": "pumpkin-killer",
+   "kerst": "cute-husky",
+   "none": "alien-baby"
+  },
   "_info": "Ordem dos cartões. Na estação 'halloween' vale 'list'; fora dela, os modelos de 'swap' trocam de lugar. Modelo sem preço é pulado e entra o próximo de 'reserve'.",
   "list": [
    "alien-baby",
@@ -1315,6 +1332,64 @@
      "Shadow"
     ]
    }
+  },
+  {
+   "slug": "virgin-mary",
+   "name": "Virgin Mary",
+   "collection": "geloof",
+   "ficha": false,
+   "photos": [
+    "virgin-mary-05.webp",
+    "virgin-mary-14-popzu.webp",
+    "virgin-mary-11-popzu.webp",
+    "virgin-mary-13-popzu.webp"
+   ],
+   "tagline": {
+    "nl": "Met gevouwen handen en een blauwe mantel.",
+    "fr": "Les mains jointes, dans son manteau bleu.",
+    "en": "Hands folded, in her blue mantle."
+   },
+   "sizes": [
+    {
+     "key": "s",
+     "cm": 16,
+     "price": 9
+    },
+    {
+     "key": "l",
+     "cm": 23,
+     "price": 18
+    }
+   ]
+  },
+  {
+   "slug": "jesus-christ",
+   "name": "Jesus Christ",
+   "collection": "geloof",
+   "ficha": false,
+   "photos": [
+    "jesus-christ-09.webp",
+    "jesus-christ-06-popzu.webp",
+    "jesus-christ-02-popzu.webp",
+    "jesus-christ-04-popzu.webp"
+   ],
+   "tagline": {
+    "nl": "Een zachte, vriendelijke figuur voor op je plank.",
+    "fr": "Une figurine douce et bienveillante pour votre étagère.",
+    "en": "A gentle, friendly figure for your shelf."
+   },
+   "sizes": [
+    {
+     "key": "s",
+     "cm": 16,
+     "price": 9
+    },
+    {
+     "key": "l",
+     "cm": 23,
+     "price": 18
+    }
+   ]
   }
  ],
  "kerst": {

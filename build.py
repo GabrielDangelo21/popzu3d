@@ -368,7 +368,9 @@ def kaart(lang, m, cls=""):
     """Karakterkaart: naam, collectie, drie meters en de superkracht."""
     f = ficha(m)
     if not f:
-        WARN.append(f"Sem ficha em fichas.json: {m['slug']}")
+        # "ficha": false no catalog.json = sem ficha de propósito (ex.: figuras religiosas, decisão do dono em 26/11/2026)
+        if m.get("ficha", True):
+            WARN.append(f"Sem ficha em fichas.json: {m['slug']}")
         return ""
     lab = FICHAS["labels"][lang]
     col = COLS[m["collection"]]
@@ -401,6 +403,8 @@ def card(lang, m, fav=False, halloween=False):
     body = f'<h3><a href="{href}">{e(nm(m, lang))}</a></h3>'
     if f:
         body += f'<p class="line">{e(f["power"][lang])}</p>'
+    elif m.get("tagline", {}).get(lang):
+        body += f'<p class="line">{e(m["tagline"][lang])}</p>'
     extra = card_heights(lang, m)
     if m.get("colors"):
         extra = f'{extra}, {T(lang, "card_colors", n=len(m["colors"]["options"]))}' if extra else T(lang, "card_colors", n=len(m["colors"]["options"]))
