@@ -1390,6 +1390,34 @@
      "price": 18
     }
    ]
+  },
+  {
+   "slug": "santa-claus",
+   "name": "Santa Claus",
+   "collection": "geloof",
+   "photos": [
+    "papai-noel-10.webp",
+    "papai-noel-01-popzu.webp",
+    "papai-noel-02-popzu.webp",
+    "papai-noel-04-popzu.webp"
+   ],
+   "tagline": {
+    "nl": "Met zijn kerstboom en cadeautjes, op een besneeuwde sokkel.",
+    "fr": "Avec son sapin et ses cadeaux, sur un socle enneigé.",
+    "en": "With his tree and presents, on a snowy base."
+   },
+   "sizes": [
+    {
+     "key": "s",
+     "cm": 20,
+     "price": 22
+    },
+    {
+     "key": "l",
+     "cm": 28,
+     "price": 45
+    }
+   ]
   }
  ],
  "kerst": {

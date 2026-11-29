@@ -48,6 +48,7 @@
     "super-nova": {"cute": 9, "brave": 10, "chaos": 5, "power": {"nl": "Redt de dag, nog voor bedtijd.", "fr": "Sauve la journée avant l'heure du coucher.", "en": "Saves the day before bedtime."}},
     "luna": {"cute": 10, "brave": 6, "chaos": 3, "power": {"nl": "Laat een kamer stralen als de volle maan.", "fr": "Illumine une pièce comme la pleine lune.", "en": "Lights up a room like a full moon."}},
     "derp-dragon": {"cute": 7, "brave": 6, "chaos": 9, "power": {"nl": "Spuwt vuur. Vooral kleine vonkjes.", "fr": "Crache du feu. Surtout des petites étincelles.", "en": "Breathes fire. Mostly small sparks."}},
-    "the-elemental-dragon": {"cute": 3, "brave": 10, "chaos": 7, "power": {"nl": "Kiest zijn element: acht kleuren.", "fr": "Choisit son élément : huit couleurs.", "en": "Picks its element: eight colours."}}
+    "the-elemental-dragon": {"cute": 3, "brave": 10, "chaos": 7, "power": {"nl": "Kiest zijn element: acht kleuren.", "fr": "Choisit son élément : huit couleurs.", "en": "Picks its element: eight colours."}},
+    "santa-claus": {"cute": 9, "brave": 9, "chaos": 4, "power": {"nl": "Bezorgt alle cadeaus in één nacht. Met tijd over voor koekjes.", "fr": "Livre tous les cadeaux en une nuit. Et il reste du temps pour les biscuits.", "en": "Delivers every present in one night. With time left for cookies."}}
   }
 }
